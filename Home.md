@@ -2,4 +2,4 @@ Welcome to the Infrawiki! This is a proof-of-concept for the future of open-sour
 
 This wiki sources content from Appropedia, with Practical Plants and Open Source Ecology wikis coming soon. 
 
-<GlobalTOC()>
+<<GlobalTOC()>>
