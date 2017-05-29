@@ -6,6 +6,8 @@
 
 These are relatively recent developments, and time to commercialization is uncertain.
 
+Note 27.05.17: Graphite is electrically conductive, though not as much as graphene. Graphene is harder to make.
+
 == Notes and references ==
 {{reflist}}
 
